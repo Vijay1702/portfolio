@@ -20,18 +20,19 @@
     "LET_CONNECT": "連絡する",
     "DOWNLOAD_CV": "履歴書をダウンロード",
     "TAGS": {
-      "MTECH": "チェンナイCEGのMTech IT",
-      "MERN": "MERNスタック",
-      "AI_ML": "AI / 機械学習",
-      "HACKATHON": "ハッカソンファイナリスト"
+      "MTECH": "チェンナイCEGのM.Tech IT",
+      "FULLSTACK": "React · Angular · Next.js · FastAPI",
+      "AI_ML": "AI / ML ＆ Gemini API",
+      "PLAY_STORE": "Google Play 公開実績"
     }
   },
   "PROJECTS": {
     "TAG": "プロジェクト",
     "TITLE_PRE": "注目の",
     "TITLE_ACCENT": "実績",
-    "SUBTITLE": "ウェブ開発とAIにおける最近の実績の抜粋。",
+    "SUBTITLE": "ウェブ開発、モバイルアプリ、AIエンジニアリングにおける実績の抜粋。",
     "FEATURED": "注目",
+    "LIVE_PLAY_STORE": "Google Play 公開中",
     "GITHUB": "GitHub コード",
     "DEMO": "ライブデモ",
     "OVERVIEW": "概要",
@@ -39,8 +40,19 @@
     "TECH_USED": "使用技術",
     "CAT_ALL": "すべて",
     "CAT_WEB": "ウェブ・エンジニアリング",
+    "CAT_MOBILE": "モバイル ＆ Android",
     "CAT_AI": "AI / ML 統合",
     "CAT_IOT": "IoT ＆ システム",
+    "PRJ0": {
+      "TITLE": "Tendora (Fitflow) — AI フィットネス＆栄養管理アプリ",
+      "DESC": "ウェブ向けに開発しCapacitor経由でAndroid向けにリリースしたAIフィットネス・栄養管理アプリ。Google Playストアで公開中。",
+      "BULLETS": [
+        "React 19 + TypeScriptでウェブアプリを構築し、Capacitor 8でAndroid向けにGoogle Playストアへ公開",
+        "AI食事認識、カロリー推定、音声による食事記録、フォールバックモデルを備えたGemini AIトレーナーを統合",
+        "認証、アレルギー対応の食事計画、ワークアウト記録、進捗分析、通知、管理機能を含むFastAPI + PostgreSQLバックエンドを開発",
+        "pytestおよびPlaywrightによる自動テストでエンドツーエンドの品質を検証"
+      ]
+    },
     "PRJ1": {
       "TITLE": "RHB Pay — マーチャントポータル",
       "DESC": "RHB銀行向けの3モジュール決済プラットフォーム（バックオフィス、マーチャントポータル、ゲートウェイ）。マーチャントのオンボーディング、メーカー・チェッカー取引、動的フォーム、再利用可能なコンポーネント、および複数地域対応の国際化（i18n）を実装。",
@@ -102,8 +114,8 @@
       ]
     },
     "PRJ7": {
-      "TITLE": "IoT温室システム",
-      "DESC": "自動灌漑（水やり）を備えたリアルタイムの土壌・pHモニタリング。手動介入を約60%削減。",
+      "TITLE": "スマート温室ファーミング (IoT)",
+      "DESC": "リアルタイムの土壌・pHモニタリングによる自動灌漑と施肥。手作業を約60%削減。",
       "BULLETS": [
         "Raspberry PiとPythonを使用した自動温室灌漑システムの設計",
         "リアルタイムの土壌水分およびpHレベルの監視の実装",
@@ -118,10 +130,10 @@
   },
   "PERSONAL": {
     "NAME": "ビジャイ・ラメシュ",
-    "TAGLINE": "アソシエイト・ソフトウェア・エンジニア",
-    "SUB_TAGLINE": "フロントエンド ＆ AI デベロッパー",
-    "HEADLINE": "スケーラブルなウェブアプリケーションとインテリジェントなバックエンドの開発",
-    "LOCATION": "インド、タミル・ナードゥ州、チェンナイ / パットゥッコーッタイ"
+    "TAGLINE": "ソフトウェアエンジニア",
+    "SUB_TAGLINE": "フロントエンド・フルスタック ＆ AI/ML",
+    "HEADLINE": "スケーラブルなウェブ・モバイルアプリとインテリジェントなAIの構築",
+    "LOCATION": "インド、タミル・ナードゥ州 · 言語: 英語、タミル語"
   },
   "STATS": {
     "PROJECTS": "選定プロジェクト",
@@ -133,25 +145,25 @@
     "TAG": "提供サービス",
     "TITLE_PRE": "私の",
     "TITLE_ACCENT": "専門知識",
-    "SUBTITLE": "高度なウェブエンジニアリングとインテリジェントなAIシステムの架け橋となることに特化しています。",
+    "SUBTITLE": "スケーラブルなウェブ・モバイル開発とインテリジェントなAIシステムの融合に特化しています。",
     "WEB": {
-      "TITLE": "フルスタックウェブ開発",
-      "DESC": "モダンなアーキテクチャでスケーラブルかつ高性能なウェブアプリケーションを構築。MERNスタックとAngularエコシステムを専門としています。"
+      "TITLE": "フルスタック ウェブ・モバイル開発",
+      "DESC": "React、Angular、Next.js、FastAPI、Capacitorを用いて、設計からGoogle Playストア公開まで高品質なウェブ・Androidアプリを構築します。"
     },
     "AI": {
       "TITLE": "AI ＆ 機械学習の統合",
-      "DESC": "予測分析や自然言語処理からカスタムコンピュータビジョンモデルまで、アプリケーションにインテリジェントな機能を実装します。"
+      "DESC": "マルチタスク深層学習モデル（Bi-LSTM + CNN）の構築からGoogle Gemini APIの統合まで、実用的なAI機能を実装します。"
     },
     "DESIGN": {
-      "TITLE": "UI/UX デザイン ＆ プロトタイピング",
-      "DESC": "Figmaでユーザー中心の高忠実度なデザインを作成し、ピクセルパーフェクトでレスポンシブなコードに変換します。"
+      "TITLE": "UI/UX デザイン ＆ デザインシステム",
+      "DESC": "Figmaでの高忠実度プロトタイピングから、企業向けコンポーネントライブラリや40以上のStorybookデザインシステムの構築まで手掛けます。"
     }
   },
   "ABOUT": {
     "TAG": "私について",
     "TITLE_PRE": "の架け橋となる",
-    "TITLE_ACCENT": "ハードウェア ＆ ソフトウェア",
-    "BIO": "私はビジャイ・ラメシュです。Finforz Technologiesのアソシエイト・ソフトウェア・エンジニアとして、高度なウェブエンジニアリングとインテリジェントなAIシステムを橋渡しする高性能なプロフィールを持っています。名門のCollege of Engineering, Guindy (CEG)で情報技術の修士号（MTech）を取得し、電子通信工学（BE）のバックグラウンドを持つ私は、ソフトウェアアーキテクチャとシステムデザインにおける独自の二重の能力を備えています。私の専門知識は、スケーラブルなAngularアプリケーションの構築、高忠実度のUI/UXプロトタイプの作成、マルチタスク深層学習モデルのエンジニアリングにまで及びます。単に機能を構築するだけでなく、複雑な技術的課題を解決し、ビジネスにインパクトを与えるインテリジェントなソリューションを設計します。",
+    "TITLE_ACCENT": "フルスタック ＆ AI",
+    "BIO": "私はビジャイ・ラメシュです。Finforz Technologiesのアソシエイト・ソフトウェア・エンジニアとして、5か月間のインターンシップを含む1年以上の実務経験を持ち、フロントエンド、フルスタック、AI/ML開発を手掛けています。名門College of Engineering, Guindy (CEG)で情報技術の修士号（M.Tech）を取得し、電子通信工学（B.E.）のバックグラウンドを活かして、スケーラブルなソフトウェア設計と高度なAIシステムを融合させています。React.js、Angular、Next.js、TypeScript、Python、FastAPIに精通し、Google Playで公開中のAIフィットネス＆栄養管理アプリ「Tendora (Fitflow)」も開発しました。",
     "SIDE_TITLE": "学歴"
   },
   "EDUCATION": {
@@ -160,7 +172,7 @@
     "HSC": "高等二次教育",
     "SSLC": "中等教育",
     "CEG": "アンナ大学 College of Engineering, Guindy (CEG), チェンナイ",
-    "KRCE": "K. Ramakrishnan College of Engineering (Autonomous), トリチー",
+    "KRCE": "K. Ramakrishnan College of Engineering, トリチー",
     "LAUREL": "Laurel Higher Secondary School, パットゥッコーッタイ"
   },
   "SKILLS": {
@@ -168,12 +180,13 @@
     "TITLE": "スタック ＆ ツール",
     "TITLE_PRE": "スタック ＆",
     "TITLE_ACCENT": "ツール",
-    "SUBTITLE": "エンドツーエンドのソリューションを構築するために使用する技術のリスト。",
-    "CAT_FRONTEND": "フロントエンド開発",
-    "CAT_BACKEND": "バックエンド開発",
+    "SUBTITLE": "プログラミング言語、フルスタック開発、モバイル公開、データベース、AI/ML、テストを網羅した技術スタック。",
+    "CAT_LANGUAGES": "プログラミング言語",
+    "CAT_FULLSTACK": "フロントエンド ＆ バックエンド",
+    "CAT_MOBILE": "モバイル開発",
     "CAT_DB": "データベース",
     "CAT_AI": "AI / 機械学習",
-    "CAT_TOOLS": "ツール ＆ 実践"
+    "CAT_TOOLS": "ツール・プラットフォーム・テスト"
   },
   "EXPERIENCE": {
     "TAG": "経歴",
@@ -187,21 +200,21 @@
       "COMPANY": "Finforz Technologies Pvt. Ltd.",
       "LOC": "インド、チェンナイ",
       "DESC": [
-        "クライアントの要件に基づきFigmaでUI/UXプロトタイプを設計し、Angularフレームワークを使用してレスポンシブなユーザーインターフェースを開発",
-        "Angularライブラリを使用して再利用可能なカスタムコンポーネントを構築し、設計プロトタイプを製品レベルのフロントエンドコードに変換",
-        "モジュール式アーキテクチャとベストプラクティスを通じて、UIのパフォーマンス、ユーザビリティ、保守性を向上",
-        "アジャイルワークフローで協力し、予定通りに製品グレードの機能を提供"
+        "RHB Payマーチャントポータル（Angular 17、TypeScript）をメーカー・チェッカー承認フロー、動的フォーム、多言語対応（i18n）とともに開発",
+        "HRForz HRMS（Next.js、FastAPI、PostgreSQL、Redis）を設計し、給与計算、RBAC、85%以上のテストカバレッジを実現",
+        "再利用可能なReact.jsコンポーネントとREST API連携によるRinggitPayのフロントエンド機能を開発",
+        "ASEAN 16か国以上向けのCIMBリテール・法人バンキング業務フローのFigmaプロトタイプを設計",
+        "40以上のコンポーネントを備えたデザインシステム（Storybook）と社内共通のFigmaコンポーネントライブラリを構築"
       ]
     },
     "INTERN": {
-      "TITLE": "AI / ML インターン",
+      "TITLE": "ソフトウェアエンジニア・インターン",
       "COMPANY": "Finforz Technologies Pvt. Ltd.",
       "LOC": "インド",
       "DESC": [
-        "BiLSTMとCNNを組み合わせた共有エンコーダアーキテクチャを使用してマルチタスク深層学習モデルを設計",
-        "収益予測、支払い分類、異常検知のモジュールを単一の統合モデルで構築",
-        "タスク間のモデルパフォーマンスを最適化するためにランダムハイパーパラメータチューニング戦略を適用",
-        "AI/ML開発ライフサイクル（設計、トレーニング、評価、反復）におけるエンドツーエンドの経験を獲得"
+        "収益予測、支払い分類、異常検知を行うマルチタスク深層学習モデル（Bi-LSTM + CNN）を学習",
+        "Bank Rakyatの給与ファイルをMBSBの決済フォーマットへ変換するPython ETLデスクトップアプリ（PyQt5）を構築",
+        "Dockerを用いてAWSサービスをオンプレミス環境へ移行し、クラウド依存を低減"
       ]
     }
   },
@@ -279,9 +292,10 @@
   "AI_ASSISTANT": {
     "HEADER": "AI ポートフォリオ・アシスタント",
     "PLACEHOLDER": "ビジャイについて何でも聞いてください...",
-    "WELCOME": "こんにちは！ビジャイのAIアシスタントです。本日はどのような御用でしょうか？",
-    "FALLBACK": "素晴らしい質問ですね！ビジャイはウェブエンジニアリングとAIのエキスパートです。詳細はプロジェクトや経歴セクションでご確認いただけます。",
-    "CONTACT_RES": "ページ下部のお問い合わせセクション、またはLinkedInプロフィールから連絡いただけます。",
-    "SKILLS_RES": "ビジャイはAngular、React、Node.js、深層学習を専門としています。詳細はスキルセクションをご覧ください！"
+    "WELCOME": "こんにちは！ビジャイのAIアシスタントです。経歴やTendora (Fitflow)アプリ、スキルについてお気軽にお尋ねください！",
+    "FALLBACK": "ビジャイはフロントエンド、フルスタック（React、Angular、Next.js、FastAPI）、モバイル（Capacitor）、AI/ML（TensorFlow、Gemini API）を専門とするソフトウェアエンジニアです。詳細はプロジェクトや経歴をご覧ください！",
+    "CONTACT_RES": "ページ下部のお問い合わせセクション、rvijay1702@gmail.com、またはLinkedInプロフィールから連絡いただけます。",
+    "SKILLS_RES": "ビジャイはTypeScript、Python、Java、SQL、React.js、Angular 17、Next.js、FastAPI、Capacitor (Android)、PostgreSQL、Redis、Docker、TensorFlow、Google Gemini APIを扱っています！",
+    "PROJECTS_RES": "最近ではReact 19、Capacitor 8、FastAPI、Gemini APIを用いたAIフィットネス＆栄養管理アプリ「Tendora (Fitflow)」を開発し、Google Playストアに公開しました。"
   }
 }

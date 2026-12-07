@@ -20,18 +20,19 @@
     "LET_CONNECT": "Let's Connect",
     "DOWNLOAD_CV": "Download CV",
     "TAGS": {
-      "MTECH": "MTech IT @ CEG Chennai",
-      "MERN": "MERN Stack",
-      "AI_ML": "AI / ML",
-      "HACKATHON": "Hackathon Finalist"
+      "MTECH": "M.Tech IT @ CEG Chennai",
+      "FULLSTACK": "React · Angular · Next.js · FastAPI",
+      "AI_ML": "AI / ML & Gemini API",
+      "PLAY_STORE": "Google Play Published"
     }
   },
   "PROJECTS": {
     "TAG": "Projects",
     "TITLE_PRE": "Featured",
     "TITLE_ACCENT": "Work",
-    "SUBTITLE": "A selection of my recent works across web development and AI.",
+    "SUBTITLE": "A selection of my production, mobile, and AI engineering works.",
     "FEATURED": "Featured",
+    "LIVE_PLAY_STORE": "Live on Google Play Store",
     "GITHUB": "GitHub Code",
     "DEMO": "Live Demo",
     "OVERVIEW": "Overview",
@@ -39,8 +40,19 @@
     "TECH_USED": "Technologies Used",
     "CAT_ALL": "All",
     "CAT_WEB": "Web Engineering",
+    "CAT_MOBILE": "Mobile & Android",
     "CAT_AI": "AI / ML Integration",
     "CAT_IOT": "IoT & Systems",
+    "PRJ0": {
+      "TITLE": "Tendora (Fitflow) — AI Fitness & Nutrition Tracker",
+      "DESC": "AI-powered fitness and nutrition tracker built for web and shipped to Android via Capacitor — live on Google Play Store.",
+      "BULLETS": [
+        "Built a React 19 + TypeScript web app and shipped it to Android via Capacitor 8; live on Google Play Store",
+        "Integrated AI food recognition, calorie estimation, voice meal logging, and a Gemini AI trainer with fallback models",
+        "Developed the FastAPI + PostgreSQL backend covering authentication, allergy-aware meal planning, workout tracking, progress insights, notifications, and admin",
+        "Verified end-to-end reliability with automated pytest and Playwright test suites"
+      ]
+    },
     "PRJ1": {
       "TITLE": "RHB Pay — Merchant Portal",
       "DESC": "Three-module payment platform (Backoffice, Merchant Portal, Gateway) for RHB Bank — merchant onboarding, maker-checker transactions, dynamic forms, reusable components, and multi-regional i18n.",
@@ -102,8 +114,8 @@
       ]
     },
     "PRJ7": {
-      "TITLE": "IoT Greenhouse System",
-      "DESC": "Real-time soil/pH monitoring with automated irrigation; ~60% reduction in manual intervention.",
+      "TITLE": "Smart Greenhouse Farming (IoT)",
+      "DESC": "Automated irrigation and fertilization with real-time soil and pH monitoring, cutting manual work by about 60%.",
       "BULLETS": [
         "Designed automated greenhouse irrigation system using Raspberry Pi and Python",
         "Implemented real-time soil moisture and pH level monitoring",
@@ -118,10 +130,10 @@
   },
   "PERSONAL": {
     "NAME": "Vijay Ramesh",
-    "TAGLINE": "Associate Software Engineer",
-    "SUB_TAGLINE": "Frontend & AI Developer",
-    "HEADLINE": "Building Scalable Web Applications with Intelligent Backends",
-    "LOCATION": "Chennai / Pattukkottai, Tamil Nadu, India"
+    "TAGLINE": "Software Engineer",
+    "SUB_TAGLINE": "Frontend, Full-Stack & AI/ML",
+    "HEADLINE": "Building Scalable Web, Mobile & Intelligent AI Applications",
+    "LOCATION": "Tamil Nadu, India · Languages: English, Tamil"
   },
   "STATS": {
     "PROJECTS": "Selected Projects",
@@ -133,44 +145,45 @@
     "TAG": "What I Offer",
     "TITLE_PRE": "My",
     "TITLE_ACCENT": "Expertise",
-    "SUBTITLE": "Specialized in bridging the gap between sophisticated web engineering and intelligent AI systems.",
+    "SUBTITLE": "Specialized in bridging scalable web & mobile engineering with intelligent AI systems.",
     "WEB": {
-      "TITLE": "Full-Stack Web Development",
-      "DESC": "Building scalable, high-performance web applications with modern architectures. Specializing in the MERN stack and Angular ecosystem."
+      "TITLE": "Full-Stack Web & Mobile Development",
+      "DESC": "Building scalable web and Android apps with React, Angular, Next.js, FastAPI, and Capacitor — from architecture to Google Play Store publishing."
     },
     "AI": {
       "TITLE": "AI & Machine Learning Integration",
-      "DESC": "Implementing intelligent features into applications, from predictive analytics and NLP to custom computer vision models."
+      "DESC": "Engineering multi-task deep learning models (Bi-LSTM + CNN) and integrating Google Gemini API for intelligent, production-ready features."
     },
     "DESIGN": {
-      "TITLE": "UI/UX Design & Prototyping",
-      "DESC": "Crafting high-fidelity, user-centric designs in Figma and translating them into pixel-perfect, responsive code."
+      "TITLE": "UI/UX Design & Design Systems",
+      "DESC": "Crafting high-fidelity Figma prototypes, company-wide component libraries, and 40+ component Storybook design systems."
     }
   },
   "ABOUT": {
     "TAG": "About Me",
     "TITLE_PRE": "Bridging the gap between",
-    "TITLE_ACCENT": "Hardware & Software",
-    "BIO": "I'm Vijay Ramesh, an Associate Software Engineer at Finforz Technologies with a high-performance profile bridging sophisticated web engineering and intelligent AI systems. With an MTech in Information Technology from the prestigious College of Engineering, Guindy (CEG) and a background in Electronics & Communication Engineering (BE), I bring a unique dual-competency in software architectures and system design. My expertise spans building scalable Angular applications, crafting high-fidelity UI/UX prototypes, and engineering multi-task deep learning models. I don't just build features. I architect intelligent solutions that solve complex technical challenges and drive business impact.",
+    "TITLE_ACCENT": "Full-Stack & AI",
+    "BIO": "I'm Vijay Ramesh, an Associate Software Engineer at Finforz Technologies with 1+ year of experience (including a 5-month internship) in frontend, full-stack, and AI/ML development. With an M.Tech in Information Technology from College of Engineering, Guindy (CEG) and a B.E. in Electronics & Communication Engineering, I bridge scalable software architectures and intelligent AI systems. Skilled in React.js, Angular, Next.js, TypeScript, Python, and FastAPI, I also built and published Tendora (Fitflow), an AI fitness & nutrition app on Google Play.",
     "SIDE_TITLE": "Academic Journey"
   },
   "EDUCATION": {
-    "MTECH": "MTech — Information Technology",
-    "BE": "BE — Electronics & Communication Engineering",
+    "MTECH": "M.Tech — Information Technology",
+    "BE": "B.E. — Electronics & Communication Engineering",
     "CEG": "College of Engineering, Guindy (CEG), Anna University, Chennai",
-    "KRCE": "K. Ramakrishnan College of Engineering (Autonomous), Trichy"
+    "KRCE": "K. Ramakrishnan College of Engineering, Trichy"
   },
   "SKILLS": {
     "TAG": "Skills",
     "TITLE": "Stack & Tools",
     "TITLE_PRE": "Stack &",
     "TITLE_ACCENT": "Tools",
-    "SUBTITLE": "A curated list of technologies I work with to build end-to-end solutions.",
-    "CAT_FRONTEND": "Frontend Development",
-    "CAT_BACKEND": "Backend Development",
+    "SUBTITLE": "A curated stack spanning languages, full-stack web, mobile publishing, databases, AI/ML, and testing.",
+    "CAT_LANGUAGES": "Programming Languages",
+    "CAT_FULLSTACK": "Frontend & Backend",
+    "CAT_MOBILE": "Mobile Development",
     "CAT_DB": "Databases",
-    "CAT_AI": "AI / Machine Learning",
-    "CAT_TOOLS": "Tools & Practices"
+    "CAT_AI": "AI / ML",
+    "CAT_TOOLS": "Tools, Platforms & Testing"
   },
   "EXPERIENCE": {
     "TAG": "Experience",
@@ -184,23 +197,21 @@
       "COMPANY": "Finforz Technologies Pvt. Ltd.",
       "LOC": "Chennai, India",
       "DESC": [
-        "Frontend / Full-Stack: Built RHB Pay Merchant Portal (Angular 17) with standalone architecture, lazy loading, maker-checker workflows, JSON-driven form engine, and i18n support.",
-        "Architected HRForz — a full-stack HRMS using Next.js 16, React 19, FastAPI, PostgreSQL, and Redis; delivered schema-driven form engine, async payroll, RSA-signed JWT, and 85%+ test coverage.",
-        "Built a 40+ component design system (TypeScript, SCSS Modules) with complete Storybook documentation.",
-        "Contributed to RinggitPay frontend enhancements using React.js and REST API integration.",
-        "UI/UX Design: Designed end-to-end high-fidelity Figma prototypes for CIMB Group digital banking flows.",
-        "Designed RinggitPay SoftPOS Grocery App using AI-assisted tools (Claude, Stitch) and refined into a complete Figma design system.",
-        "Built a company-wide Figma component library enabling rapid, consistent multi-screen creation."
+        "Built the RHB Pay merchant portal (Angular 17, TypeScript) with maker-checker workflows, dynamic forms, and i18n.",
+        "Architected the HRForz HRMS (Next.js, FastAPI, PostgreSQL, Redis) with payroll, RBAC, and 85%+ test coverage.",
+        "Developed RinggitPay frontend features with reusable React.js components and REST API integration.",
+        "Designed Figma prototypes for CIMB's retail and corporate banking workflows across 16+ ASEAN countries.",
+        "Created a 40+ component design system (Storybook) and a company-wide Figma component library."
       ]
     },
     "INTERN": {
-      "TITLE": "AI / ML Intern",
+      "TITLE": "Software Engineer Intern",
       "COMPANY": "Finforz Technologies Pvt. Ltd.",
       "LOC": "India",
       "DESC": [
-        "AI / ML & Python Developer: Trained a multi-task deep learning model (Bi-LSTM + CNN) for revenue prediction, payment classification, and anomaly detection on financial datasets.",
-        "Engineered Ascertain File Converter (BKR-MBSB) — an ETL desktop app (PyQt5) converting Bank Rakyat payroll files into MBSB Bank's 50-field DTB bulk payment format with IFT/IBG/RENTAS routing and SWIFT mapping.",
-        "Migrated AWS services to on-premise infrastructure using Docker, reducing cloud dependency and improving deployment control."
+        "Trained a multi-task Bi-LSTM + CNN model for revenue prediction, payment classification, and anomaly detection.",
+        "Built a Python ETL desktop app (PyQt5) converting Bank Rakyat payroll files to MBSB's payment format.",
+        "Migrated AWS services to on-premise infrastructure using Docker, reducing cloud dependency."
       ]
     }
   },
@@ -263,9 +274,10 @@
   "AI_ASSISTANT": {
     "HEADER": "AI Portfolio Assistant",
     "PLACEHOLDER": "Ask me anything about Vijay...",
-    "WELCOME": "Hello! I am Vijay's AI assistant. How can I help you today?",
-    "FALLBACK": "That's a great question! Vijay is an expert in Web Engineering and AI. You can find more details in the Projects and Experience sections.",
-    "CONTACT_RES": "You can reach Vijay via the Contact section at the bottom of the page, or through his LinkedIn profile.",
-    "SKILLS_RES": "Vijay specializes in Angular, React, Node.js, and Deep Learning. Check out the Skills section for a full list!"
+    "WELCOME": "Hello! I am Vijay's AI assistant. Ask me about his experience, Tendora (Fitflow) app, skills, or how to connect!",
+    "FALLBACK": "Vijay is a Software Engineer specializing in Frontend, Full-Stack (React, Angular, Next.js, FastAPI), Mobile (Capacitor), and AI/ML (TensorFlow, Gemini API). Check out Projects and Experience for details!",
+    "CONTACT_RES": "You can reach Vijay via the Contact section at the bottom of the page, email rvijay1702@gmail.com, or through his LinkedIn profile.",
+    "SKILLS_RES": "Vijay works across TypeScript, Python, Java, SQL, React.js, Angular 17, Next.js, FastAPI, Capacitor (Android), PostgreSQL, Redis, Docker, TensorFlow, and Google Gemini API!",
+    "PROJECTS_RES": "Vijay recently built and published Tendora (Fitflow), an AI fitness & nutrition tracker on Google Play Store (React 19, Capacitor 8, FastAPI, Gemini API), alongside fintech portals like RHB Pay and HRForz."
   }
 }

@@ -48,7 +48,10 @@
             >
               {{ proj.categoryLabel | translate }}
             </span>
-            <span *ngIf="proj.highlight" class="featured-badge"
+            <span *ngIf="proj.liveBadge" class="featured-badge"
+              >🚀 {{ proj.liveBadge | translate }}</span
+            >
+            <span *ngIf="!proj.liveBadge && proj.highlight" class="featured-badge"
               >⭐ {{ 'PROJECTS.FEATURED' | translate }}</span
             >
           </div>

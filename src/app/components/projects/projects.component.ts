@@ -15,6 +15,7 @@ import { ScrollRevealDirective } from '../../directives/scroll-reveal.directive'
 const FILTERS = [
   { key: 'all', label: 'PROJECTS.CAT_ALL' },
   { key: 'web', label: 'PROJECTS.CAT_WEB' },
+  { key: 'mobile', label: 'PROJECTS.CAT_MOBILE' },
   { key: 'ai', label: 'PROJECTS.CAT_AI' },
 ];
 

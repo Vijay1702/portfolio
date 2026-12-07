@@ -36,10 +36,19 @@ export class AiAssistantComponent {
     setTimeout(() => {
       let key = 'AI_ASSISTANT.FALLBACK';
 
-      if (input.includes('contact')) {
+      if (input.includes('contact') || input.includes('email') || input.includes('reach')) {
         key = 'AI_ASSISTANT.CONTACT_RES';
-      } else if (input.includes('skill') || input.includes('tech')) {
+      } else if (input.includes('skill') || input.includes('tech') || input.includes('stack')) {
         key = 'AI_ASSISTANT.SKILLS_RES';
+      } else if (
+        input.includes('tendora') ||
+        input.includes('fitflow') ||
+        input.includes('project') ||
+        input.includes('app') ||
+        input.includes('play') ||
+        input.includes('mobile')
+      ) {
+        key = 'AI_ASSISTANT.PROJECTS_RES';
       }
 
       this.translate.get(key).subscribe((res) => {

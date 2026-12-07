@@ -39,7 +39,7 @@ export interface Experience {
 export interface Project {
   id: number;
   title: string;
-  categories: ('web' | 'ai' | 'iot')[];
+  categories: ('web' | 'ai' | 'iot' | 'mobile')[];
   categoryLabel: string;
   emoji: string;
   description: string;
@@ -48,6 +48,7 @@ export interface Project {
   github: string;
   demo: string | null;
   highlight: boolean;
+  liveBadge?: string;
 }
 
 export interface Certification {
