@@ -102,7 +102,7 @@ export const experiences: Experience[] = [
     title: 'EXPERIENCE.FINFORZ.TITLE',
     company: 'EXPERIENCE.FINFORZ.COMPANY',
     type: 'EXPERIENCE.TYPE_FULL',
-    period: 'June 2025 – Present',
+    period: 'EXPERIENCE.FINFORZ.PERIOD',
     location: 'EXPERIENCE.FINFORZ.LOC',
     description: [
       'EXPERIENCE.FINFORZ.DESC.0',
@@ -130,7 +130,7 @@ export const experiences: Experience[] = [
     title: 'EXPERIENCE.INTERN.TITLE',
     company: 'EXPERIENCE.INTERN.COMPANY',
     type: 'EXPERIENCE.TYPE_INTERN',
-    period: 'January 2025 – May 2025',
+    period: 'EXPERIENCE.INTERN.PERIOD',
     location: 'EXPERIENCE.INTERN.LOC',
     description: [
       'EXPERIENCE.INTERN.DESC.0',

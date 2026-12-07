@@ -193,11 +193,13 @@
     "TITLE": "プロフェッショナルな歩み",
     "TITLE_PRE": "プロフェッショナルな",
     "TITLE_ACCENT": "歩み",
+    "SUBTITLE": "フルスタック開発、金融ポータル、UI/UXシステム、AI/MLにおける実務経験。",
     "TYPE_FULL": "正社員",
     "TYPE_INTERN": "インターンシップ",
     "FINFORZ": {
       "TITLE": "アソシエイト・ソフトウェア・エンジニア",
       "COMPANY": "Finforz Technologies Pvt. Ltd.",
+      "PERIOD": "2025年6月 – 現在",
       "LOC": "インド、チェンナイ",
       "DESC": [
         "RHB Payマーチャントポータル（Angular 17、TypeScript）をメーカー・チェッカー承認フロー、動的フォーム、多言語対応（i18n）とともに開発",
@@ -210,6 +212,7 @@
     "INTERN": {
       "TITLE": "ソフトウェアエンジニア・インターン",
       "COMPANY": "Finforz Technologies Pvt. Ltd.",
+      "PERIOD": "2025年1月 – 2025年5月",
       "LOC": "インド",
       "DESC": [
         "収益予測、支払い分類、異常検知を行うマルチタスク深層学習モデル（Bi-LSTM + CNN）を学習",
@@ -292,10 +295,41 @@
   "AI_ASSISTANT": {
     "HEADER": "AI ポートフォリオ・アシスタント",
     "PLACEHOLDER": "ビジャイについて何でも聞いてください...",
-    "WELCOME": "こんにちは！ビジャイのAIアシスタントです。経歴やTendora (Fitflow)アプリ、スキルについてお気軽にお尋ねください！",
-    "FALLBACK": "ビジャイはフロントエンド、フルスタック（React、Angular、Next.js、FastAPI）、モバイル（Capacitor）、AI/ML（TensorFlow、Gemini API）を専門とするソフトウェアエンジニアです。詳細はプロジェクトや経歴をご覧ください！",
-    "CONTACT_RES": "ページ下部のお問い合わせセクション、rvijay1702@gmail.com、またはLinkedInプロフィールから連絡いただけます。",
-    "SKILLS_RES": "ビジャイはTypeScript、Python、Java、SQL、React.js、Angular 17、Next.js、FastAPI、Capacitor (Android)、PostgreSQL、Redis、Docker、TensorFlow、Google Gemini APIを扱っています！",
-    "PROJECTS_RES": "最近ではReact 19、Capacitor 8、FastAPI、Gemini APIを用いたAIフィットネス＆栄養管理アプリ「Tendora (Fitflow)」を開発し、Google Playストアに公開しました。"
+    "WELCOME": "こんにちは！ビジャイのAIアシスタントです。現在の仕事、Tendora (Fitflow)アプリ、スキル、実績、学歴、連絡先など何でもお尋ねください！",
+    "GREETING_RES": "こんにちは！👋 ビジャイのポートフォリオへようこそ。現在の業務、Tendora (Fitflow)、技術スタック、学歴、連絡先についてお答えできます。",
+    "WHO_RES": "ビジャイ・ラメシュはFinforz Technologiesのアソシエイト・ソフトウェア・エンジニアで、5か月間のインターンシップを含む1年以上のフロントエンド、フルスタック、AI/ML開発経験を持ち、アンナ大学CEGで情報技術の修士号を取得しています。",
+    "CURRENT_RES": "現在ビジャイはFinforz Technologiesの正社員ソフトウェアエンジニア（2025年6月〜）としてAngular 17、Next.js、React、FastAPI、Figmaを用いた金融・HRMSシステムを開発しており、最近はAIフィットネスアプリ「Tendora (Fitflow)」をGoogle Playストアに公開しました！",
+    "TENDORA_RES": "「Tendora (Fitflow)」はGoogle Playストアで公開中のAIフィットネス＆栄養管理アプリです！React 19、TypeScript、Tailwind CSS、Capacitor 8、FastAPI、PostgreSQL、Gemini APIで構築され、AI食事認識、カロリー推定、音声食事記録、フォールバック付きGemini AIトレーナー、pytest/Playwrightテストを備えています。",
+    "FINFORZ_PROJECTS_RES": "Finforzでは、RHB Payマーチャントポータル（Angular 17、メーカー・チェッカー、i18n）、HRForz HRMS（Next.js、FastAPI、PostgreSQL、Redis、テストカバレッジ85%以上）、RinggitPayのReact.js機能、ASEAN 16か国以上向けCIMBのFigmaフロー、Python/PyQt5 ETLツール（Ascertain）を手掛けました。",
+    "ACADEMIC_PROJECTS_RES": "学術プロジェクトでは、駐車検索時間を約40%削減する「スマートパーキングアプリ」（React.js、Python、ML、MongoDB）と、手作業を約60%削減する「スマート温室ファーミング (IoT)」（Raspberry Pi、Python）を開発しました。",
+    "PROJECTS_RES": "現在8つの主要実績を掲載しています：Tendora (Fitflow)（Google Play公開中）、RHB Pay、HRForz HRMS、Ascertainファイルコンバーター、CIMB Pay UI、RinggitPay SoftPOS、スマートパーキング、スマート温室ファーミング(IoT)。気になるものがあればお尋ねください！",
+    "EXPERIENCE_RES": "Finforz Technologiesで1年以上の経験があります。正社員（2025年6月〜現在）としてRHB Pay、HRForz、RinggitPay、CIMBプロトタイプ、40以上のStorybookデザインシステムを担当。インターン（2025年1月〜5月）ではBi-LSTM + CNNモデル、PyQt5 ETLアプリ、Dockerによるオンプレミス移行を実施しました。",
+    "SKILLS_RES": "言語（TypeScript、JavaScript、Python、Java、SQL）、Web/バックエンド（React.js、Angular 17、Next.js、FastAPI、Node.js、REST API、JWT、RBAC）、モバイル（Capacitor Android、Google Play公開）、DB（PostgreSQL、MySQL、MongoDB、Redis）、AI/ML（TensorFlow、Bi-LSTM、CNN、Google Gemini API）、Docker、Figma、Storybook、pytest、Playwrightを扱います。",
+    "AI_ML_RES": "AI/ML領域ではTensorFlow、Keras、Scikit-learn、Pandas、NumPy、Bi-LSTM、CNN、NLP、Google Gemini APIを活用し、マルチタスク深層学習モデルからTendoraのAI食事認識・AIトレーナー機能まで実装しています。",
+    "FRONTEND_RES": "フロントエンド・UI/UXではReact 19、Angular 17、Next.js、TypeScript、RxJS、Tailwind CSSを使用し、40以上のStorybookデザインシステムや社内共通Figmaコンポーネントライブラリを構築しています。",
+    "BACKEND_RES": "バックエンド・DevOpsではFastAPI、Node.js、Express.js、JWT/RBAC認証、PostgreSQL、MySQL、MongoDB、Redisを用いたREST API構築に加え、Dockerでのオンプレミス移行やpytest・Vitest・Playwrightによる自動テストを行っています。",
+    "MOBILE_RES": "モバイル開発ではReact + TypeScriptのウェブアプリをCapacitor 8でAndroid向けにビルドし、Google Playストアへの公開まで対応しています（Tendora (Fitflow)を公開中）。",
+    "EDUCATION_RES": "アンナ大学 College of Engineering, Guindy (CEG) で情報技術修士（CGPA 8.2、2023–2025）、K. Ramakrishnan College of Engineering で電子通信工学学士（CGPA 8.45、2019–2023）を取得しています。",
+    "CERTS_RES": "Smart India Hackathon 2022 全国ファイナリストであり、Wipro TalentNext Java J2EE認定およびDigital Skill Readiness Programを修了しています。",
+    "LANGUAGES_RES": "ビジャイは英語とタミル語を話します。このポートフォリオサイトも上部ナビゲーションバーから英語（EN）と日本語（JP）を切り替えられます！",
+    "AVAILABILITY_RES": "はい、フロントエンド、フルスタック、AI/ML分野の新しい機会を歓迎しています！rvijay1702@gmail.com またはお問い合わせフォームからご連絡ください。",
+    "RESUME_RES": "最新の1ページ版履歴書は、上部ナビゲーションバーの「履歴書」またはヒーローセクションの「履歴書をダウンロード」からいつでもダウンロードできます！",
+    "CONTACT_RES": "メール（rvijay1702@gmail.com）、電話（+91-9080325548）、LinkedIn、またはページ下部のお問い合わせフォームからご連絡いただけます。拠点はインド・タミル・ナードゥ州です。",
+    "HELP_RES": "1) Finforzでの現在の業務、2) Tendora (Fitflow)アプリ、3) 技術スタック、4) 経歴・インターンシップ、5) 学歴・資格、6) 連絡先・履歴書ダウンロードについて質問できます。",
+    "THANKS_RES": "どういたしまして！プロジェクトや技術スタック、連絡方法など他にも知りたいことがあればお知らせください。",
+    "FALLBACKS": [
+      "私はビジャイ・ラメシュのポートフォリオ案内用AIです！現在の業務、Tendora (Fitflow)アプリ、技術スタック、学歴などについて質問してみてください。",
+      "うまく意図を読み取れませんでした。ビジャイのプロジェクト、AI/ML実績、モバイル公開、資格、連絡先などについてお答えできます。",
+      "ヒント：「Tendoraとは？」「スキルを教えて」「インターンの経験は？」と聞くか、下のクイックトピックをタップしてみてください！",
+      "別の聞き方も学習中です。React/Angular/FastAPI、CEGでの修士研究、ハッカソン実績、履歴書のダウンロード方法などもお答えできます。"
+    ],
+    "QUICK": {
+      "CURRENT": "現在の仕事",
+      "TENDORA": "Tendoraアプリ",
+      "SKILLS": "技術スタック",
+      "EXPERIENCE": "経歴",
+      "EDUCATION": "学歴",
+      "CONTACT": "連絡先"
+    }
   }
 }

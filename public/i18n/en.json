@@ -190,11 +190,13 @@
     "TITLE": "Professional Journey",
     "TITLE_PRE": "Professional",
     "TITLE_ACCENT": "Journey",
+    "SUBTITLE": "Real-world experience across full-stack engineering, banking portals, UI/UX systems, and AI/ML.",
     "TYPE_FULL": "Full-time",
     "TYPE_INTERN": "Internship",
     "FINFORZ": {
       "TITLE": "Associate Software Engineer",
       "COMPANY": "Finforz Technologies Pvt. Ltd.",
+      "PERIOD": "June 2025 – Present",
       "LOC": "Chennai, India",
       "DESC": [
         "Built the RHB Pay merchant portal (Angular 17, TypeScript) with maker-checker workflows, dynamic forms, and i18n.",
@@ -207,6 +209,7 @@
     "INTERN": {
       "TITLE": "Software Engineer Intern",
       "COMPANY": "Finforz Technologies Pvt. Ltd.",
+      "PERIOD": "January 2025 – May 2025",
       "LOC": "India",
       "DESC": [
         "Trained a multi-task Bi-LSTM + CNN model for revenue prediction, payment classification, and anomaly detection.",
@@ -274,10 +277,41 @@
   "AI_ASSISTANT": {
     "HEADER": "AI Portfolio Assistant",
     "PLACEHOLDER": "Ask me anything about Vijay...",
-    "WELCOME": "Hello! I am Vijay's AI assistant. Ask me about his experience, Tendora (Fitflow) app, skills, or how to connect!",
-    "FALLBACK": "Vijay is a Software Engineer specializing in Frontend, Full-Stack (React, Angular, Next.js, FastAPI), Mobile (Capacitor), and AI/ML (TensorFlow, Gemini API). Check out Projects and Experience for details!",
-    "CONTACT_RES": "You can reach Vijay via the Contact section at the bottom of the page, email rvijay1702@gmail.com, or through his LinkedIn profile.",
-    "SKILLS_RES": "Vijay works across TypeScript, Python, Java, SQL, React.js, Angular 17, Next.js, FastAPI, Capacitor (Android), PostgreSQL, Redis, Docker, TensorFlow, and Google Gemini API!",
-    "PROJECTS_RES": "Vijay recently built and published Tendora (Fitflow), an AI fitness & nutrition tracker on Google Play Store (React 19, Capacitor 8, FastAPI, Gemini API), alongside fintech portals like RHB Pay and HRForz."
+    "WELCOME": "Hello! I'm Vijay's AI assistant. Ask me about his current role, Tendora (Fitflow) app, skills, projects, education, or contact info!",
+    "GREETING_RES": "Hey there! 👋 Welcome to Vijay's portfolio. Ask me what he's working on right now, about Tendora (Fitflow), his tech stack, education, or how to contact him.",
+    "WHO_RES": "Vijay Ramesh is an Associate Software Engineer at Finforz Technologies with 1+ year of experience (including a 5-month internship) in Frontend, Full-Stack, and AI/ML development, plus an M.Tech in IT from CEG, Anna University.",
+    "CURRENT_RES": "Right now, Vijay is working full-time as an Associate Software Engineer at Finforz Technologies (since June 2025) building Angular 17, Next.js, React, FastAPI, and Figma banking/HRMS systems — and recently published Tendora (Fitflow) on Google Play Store!",
+    "TENDORA_RES": "Tendora (Fitflow) is Vijay's AI-powered fitness & nutrition tracker, live on Google Play Store! Built with React 19, TypeScript, Tailwind CSS, Capacitor 8, FastAPI, PostgreSQL, and Gemini API — featuring AI food recognition, calorie estimation, voice meal logging, a Gemini AI trainer with fallback models, and pytest + Playwright testing.",
+    "FINFORZ_PROJECTS_RES": "At Finforz, Vijay built the RHB Pay merchant portal (Angular 17, maker-checker, i18n), architected HRForz HRMS (Next.js, FastAPI, PostgreSQL, Redis, 85%+ test coverage), contributed React.js features to RinggitPay, designed CIMB Figma flows across 16+ ASEAN countries, and built a Python/PyQt5 ETL converter (Ascertain File Converter).",
+    "ACADEMIC_PROJECTS_RES": "Vijay's academic projects include the Smart Parking App (React.js, Python, ML, MongoDB — reducing parking search time by ~40%) and Smart Greenhouse Farming (IoT) using Raspberry Pi & Python (real-time soil/pH monitoring, cutting manual work by ~60%).",
+    "PROJECTS_RES": "Vijay has 8 featured works: Tendora (Fitflow) live on Google Play Store, RHB Pay, HRForz HRMS, Ascertain File Converter, CIMB Pay UI, RinggitPay SoftPOS, Smart Parking App, and Smart Greenhouse Farming (IoT). Ask about any one for details!",
+    "EXPERIENCE_RES": "Vijay has 1+ year at Finforz Technologies: Associate Software Engineer (Jun 2025 – Present) working on RHB Pay, HRForz, RinggitPay, CIMB Figma prototypes, and a 40+ Storybook design system; and Software Engineer Intern (Jan – May 2025) building a Bi-LSTM + CNN model, PyQt5 ETL desktop app, and Docker on-prem migration.",
+    "SKILLS_RES": "Vijay's stack spans Languages (TypeScript, JavaScript, Python, Java, SQL), Frontend & Backend (React.js, Angular 17, Next.js, RxJS, Tailwind, Node.js, FastAPI, REST, JWT, RBAC), Mobile (Capacitor Android, Google Play), DBs (PostgreSQL, MySQL, MongoDB, Redis), AI/ML (TensorFlow, Keras, Bi-LSTM, CNN, Gemini API), and Tools (Docker, Figma, Storybook, pytest, Vitest, Playwright).",
+    "AI_ML_RES": "In AI/ML, Vijay works with TensorFlow, Keras, Scikit-learn, Pandas, NumPy, Bi-LSTM, CNN, NLP, and Google Gemini API — from training multi-task deep learning models to shipping Gemini-powered food recognition and AI coaching in Tendora.",
+    "FRONTEND_RES": "On the frontend & UI/UX side, Vijay builds with React 19, Angular 17, Next.js, TypeScript, RxJS, Tailwind CSS, HTML/CSS, and creates 40+ component Storybook design systems and company-wide Figma component libraries.",
+    "BACKEND_RES": "On the backend & DevOps side, Vijay builds REST APIs with FastAPI, Node.js, and Express.js using JWT/RBAC auth, PostgreSQL, MySQL, MongoDB, and Redis — plus Docker on-prem migrations and automated testing with pytest, Vitest, and Playwright.",
+    "MOBILE_RES": "For mobile, Vijay ships React + TypeScript web apps to Android using Capacitor 8 and handles full Google Play Store publishing — demonstrated by Tendora (Fitflow), live on Google Play!",
+    "EDUCATION_RES": "Vijay earned his M.Tech in Information Technology from College of Engineering, Guindy (CEG), Anna University (8.2 CGPA, 2023–2025) and B.E. in Electronics & Communication Engineering from K. Ramakrishnan College of Engineering, Trichy (8.45 CGPA, 2019–2023).",
+    "CERTS_RES": "Vijay was a National Finalist in Smart India Hackathon 2022 (Municipal Finances and Tax Management System) and holds Wipro's TalentNext Java J2EE Certification & Digital Skill Readiness Program.",
+    "LANGUAGES_RES": "Vijay speaks English and Tamil — and this portfolio website supports switching between English (EN) and Japanese (JP) using the switcher in the top navbar!",
+    "AVAILABILITY_RES": "Yes, Vijay is open to exciting Frontend, Full-Stack, and AI/ML opportunities! You can reach him at rvijay1702@gmail.com or via the Contact section.",
+    "RESUME_RES": "You can download Vijay's updated 1-page resume anytime by clicking 'Resume' in the top navbar or 'Download CV' in the Hero section.",
+    "CONTACT_RES": "You can reach Vijay at rvijay1702@gmail.com, +91-9080325548, on LinkedIn, or via the Contact form at the bottom of the page. Based in Tamil Nadu, India.",
+    "HELP_RES": "You can ask me about: 1) Current role at Finforz, 2) Tendora (Fitflow) Google Play app, 3) Full tech stack (React, Angular, FastAPI, AI/ML), 4) Work experience & internship, 5) Education & certifications, or 6) Contact & resume download.",
+    "THANKS_RES": "You're welcome! Let me know if you want to explore any of Vijay's projects, skills, or contact details.",
+    "FALLBACKS": [
+      "I'm specialized in answering questions about Vijay Ramesh! Try asking about his current role at Finforz, Tendora (Fitflow), tech stack, or education.",
+      "I didn't quite match a topic for that — you can ask me about Vijay's projects, AI/ML experience, mobile publishing, certifications, or contact info.",
+      "Tip: ask 'What is Tendora?', 'What are Vijay's skills?', 'Tell me about his internship', or tap one of the quick topic chips below!",
+      "Still learning new phrasing! Try asking about Angular/React/FastAPI, his M.Tech at CEG, Smart India Hackathon, or how to download his resume."
+    ],
+    "QUICK": {
+      "CURRENT": "Current Role",
+      "TENDORA": "Tendora App",
+      "SKILLS": "Tech Stack",
+      "EXPERIENCE": "Experience",
+      "EDUCATION": "Education",
+      "CONTACT": "Contact"
+    }
   }
 }

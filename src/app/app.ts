@@ -36,6 +36,15 @@ import { TranslateModule, TranslateService } from '@ngx-translate/core';
 })
 export class App {
   constructor(private readonly translate: TranslateService) {
-    this.translate.use('en');
+    let savedLang = 'en';
+    try {
+      const stored = localStorage.getItem('portfolio_lang');
+      if (stored === 'en' || stored === 'jpn') {
+        savedLang = stored;
+      }
+    } catch {
+      // Ignore storage errors
+    }
+    this.translate.use(savedLang);
   }
 }

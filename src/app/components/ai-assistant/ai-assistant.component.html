@@ -9,12 +9,23 @@
       <button class="close-btn" (click)="toggleChat()">×</button>
     </div>
 
-    <div class="chat-messages">
+    <div class="chat-messages" #messagesContainer>
       <div *ngFor="let msg of messages" [class]="'message ' + msg.role">
         <div class="message-content">
           {{ msg.content }}
         </div>
       </div>
+    </div>
+
+    <div class="quick-prompts">
+      <button
+        *ngFor="let item of quickPrompts"
+        type="button"
+        class="quick-chip"
+        (click)="askQuick(item.query)"
+      >
+        {{ item.labelKey | translate }}
+      </button>
     </div>
 
     <div class="chat-input-area">
